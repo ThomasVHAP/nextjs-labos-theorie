@@ -31,6 +31,9 @@ const NavBar = () => {
             <NavLink href="/" label="Home"></NavLink>
             <NavLink href="/jokes" label="Jokes"></NavLink>
             <NavLink href="/users" label="Users"/>
+            <NavLink href="/labo17Search" label="labo17 Home"></NavLink>
+            <NavLink href="/labo17Search/search" label="labo 17 search"></NavLink>
+            <NavLink href="/labo17Search/sort" label="labo 17 sort"></NavLink>
         </nav>
     )
 };

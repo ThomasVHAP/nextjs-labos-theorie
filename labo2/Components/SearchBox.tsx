@@ -1,7 +1,7 @@
 "use client"
 
 import { useRouter, useSearchParams } from "next/navigation";
-import { SubmitEventHandler, useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 
 const SearchBox = () => {
 
@@ -15,8 +15,8 @@ const SearchBox = () => {
 
     // voor live te typen in the url
     useEffect(() => {
-        const params = new URLSearchParams(serchParams.toString());
-
+        const params = new URLSearchParams(serchParams.toString().toLocaleLowerCase());
+        
         if (searchField !== "") {
             params.set("q", searchField);
         } else {
