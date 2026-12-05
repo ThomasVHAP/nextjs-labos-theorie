@@ -1,6 +1,6 @@
 "use client"
 
-import { Coin, FetchCoin } from "@/.next/types/bitcoin";
+import { Coin, FetchCoin } from "@/types/bitcoin";
 import CurrencyList from "./CurrencyList";
 import { useEffect, useState } from "react";
 
@@ -35,8 +35,8 @@ const CurrencyCard = ({coin} : CurrencyCardProps) => {
 
     return (
         <>
-            <h2>{newCoin.chartName}</h2>
-            <p>{newCoin.disclaimer}</p>
+            <h2 style={{color: "green"}}>{newCoin.chartName}</h2>
+            <p style={{color: "green"}}>{newCoin.disclaimer}</p>
             <CurrencyList valuta={valuta}/>
         </>
     )

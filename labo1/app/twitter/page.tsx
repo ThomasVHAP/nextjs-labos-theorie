@@ -1,5 +1,4 @@
-import { Coin, FetchCoin } from "@/.next/types/bitcoin";
-import { Posts, Profiles } from "@/.next/types/twitter";
+import { Post, Profile } from "@/types/twitter";
 import CurrencyCard from "@/Components/CunrrencyCard";
 import LikeButton from "@/Components/LikeButton";
 import Image from "next/image";
@@ -13,15 +12,15 @@ export default async function Home() {
         if (!resPost.ok || !resProfile.ok) {
             throw new Error("too damn bad");
         }
-        const handlePost : Posts[] = await resPost.json();
-        const handleProfile : Profiles[] = await resProfile.json();
+        const handlePost : Post[] = await resPost.json();
+        const handleProfile : Profile[] = await resProfile.json();
 
         return {handlePost, handleProfile}
     }
     
     const data = await fetchData()
-    const profiles : Profiles[] = [...data.handleProfile];
-    const posts : Posts[] = [...data.handlePost]
+    const profiles : Profile[] = [...data.handleProfile];
+    const posts : Post[] = [...data.handlePost]
 
     return (
         <div>

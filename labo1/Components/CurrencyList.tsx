@@ -1,6 +1,6 @@
 "use client"
 
-import { Coin } from "@/.next/types/bitcoin";
+import { Coin } from "@/types/bitcoin";
 import { useState } from "react";
 
 interface ValutaCardProps {
@@ -23,9 +23,9 @@ const ValutaCard = ({ coin }: ValutaCardProps) => {
             }}
             onClick={() => setIsSelected((prev) => !prev)}
         >
-            <h3>{coin.code}</h3>
-            <p>{coin.rate_float}</p>
-            <p>{coin.description}</p>
+            <h3 style={{color: "green"}}>{coin.code}</h3>
+            <p style={{color: "green"}}>{coin.rate_float}</p>
+            <p style={{color: "green"}}>{coin.description}</p>
         </div>
     );
 };

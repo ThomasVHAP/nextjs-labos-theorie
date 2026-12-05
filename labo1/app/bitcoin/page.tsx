@@ -1,4 +1,4 @@
-import { Coin, FetchCoin } from "@/.next/types/bitcoin";
+import { Coin, FetchCoin } from "@/types/bitcoin"
 import CurrencyCard from "@/Components/CunrrencyCard";
 import Image from "next/image";
 
